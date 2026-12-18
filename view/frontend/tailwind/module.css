@@ -1,0 +1,55 @@
+/**
+ * Copyright © Mage2Expert. All rights reserved.
+ *
+ * Order summary on the Hyvä checkout success page. The base module's success.css
+ * relies on Luma table styles, which Hyvä does not ship.
+ */
+.m2e-osc-success__title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.m2e-osc-success__items {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.m2e-osc-success__items th,
+.m2e-osc-success__items td {
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.m2e-osc-success__items thead th {
+    border-bottom: 1px solid #d1d5db;
+    font-weight: 600;
+}
+
+.m2e-osc-success__items tbody td {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.m2e-osc-success__items tbody small {
+    color: #6b7280;
+}
+
+.m2e-osc-success__items .a-center {
+    text-align: center;
+}
+
+.m2e-osc-success__items .a-right {
+    text-align: right;
+}
+
+.m2e-osc-success__items tfoot th,
+.m2e-osc-success__items tfoot td {
+    padding-top: 6px;
+    padding-bottom: 6px;
+    font-weight: 400;
+}
+
+.m2e-osc-success__items tfoot tr:first-child th,
+.m2e-osc-success__items tfoot tr:first-child td {
+    padding-top: 14px;
+}

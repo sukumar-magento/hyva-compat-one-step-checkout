@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Mage2Expert. All rights reserved.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <!-- Registers this module with Hyvä so its tailwind/module.css is part of the theme build -->
+    <type name="Hyva\CompatModuleFallback\Model\CompatModuleRegistry">
+        <arguments>
+            <argument name="compatModules" xsi:type="array">
+                <item name="mage2expert-one-step-checkout" xsi:type="array">
+                    <item name="original_module" xsi:type="string">Mage2Expert_OneStepCheckout</item>
+                    <item name="compat_module" xsi:type="string">Mage2Expert_HyvaCompatOneStepCheckout</item>
+                </item>
+            </argument>
+        </arguments>
+    </type>
+    <!-- Checkout pages are served by the Luma fallback theme on Hyvä store views -->
+    <type name="Hyva\ThemeFallback\Config\ThemeFallback">
+        <plugin name="mage2expert_hyvacompat_osc_theme_fallback"
+                type="Mage2Expert\HyvaCompatOneStepCheckout\Plugin\AddCheckoutToThemeFallback"/>
+    </type>
+</config>
